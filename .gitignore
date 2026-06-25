@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data (large files)
+data/COVID-19_Radiography_Database/
+data/*.zip
+data/*.tar.gz
+data/*.h5
+*.csv
+
+# Saved models & weights
+models/*.h5
+models/*.keras
+models/*.pb
+models/saved_model/
+*.ckpt
+*.pth
+*.pt
+
+# Logs
+logs/
+*.log
+runs/
+tensorboard_logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results
+results/
+outputs/
